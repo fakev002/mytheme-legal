@@ -1,0 +1,5 @@
+# Minimal Jekyll config used by GitHub Pages.
+title: MyTheme Trip · Legal
+description: Privacy Policy and Terms of Service for MyTheme Trip.
+theme: minima
+markdown: kramdown
